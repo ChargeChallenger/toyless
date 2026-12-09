@@ -1,8 +1,12 @@
-# Toyless
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="Toyless" width="360">
+</p>
 
-[![Release](https://img.shields.io/badge/Release-v0.1.0-brightgreen.svg)](https://github.com/ChargeChallenger/toyless/releases)
-[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-RP2040_%7C_Pico_W-lightgrey.svg)](Platform)
+<p align="center">
+  <a href="https://github.com/ChargeChallenger/toyless/releases"><img src="https://img.shields.io/badge/Release-v0.1.0-brightgreen.svg" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPL v3"></a>
+  <img src="https://img.shields.io/badge/Platform-RP2040_%7C_Pico_W-lightgrey.svg" alt="Platform">
+</p>
 
 **Toyless** - открытый аппаратный эмулятор базы *Disney Infinity* для Xbox 360 на базе микроконтроллера Raspberry Pi Pico W. Проект решает проблему недоступности и дороговизны оригинальной физической базы и фигурок, позволяя играть и управлять фигурками через встроенный веб-интерфейс без использования настоящих NFC-игрушек.
 
