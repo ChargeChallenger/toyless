@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 740" width="1120" height="740">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .sys-box { fill: #f8fafc; stroke: #1e293b; stroke-width: 2; }
+      .sys-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .uc { fill: #ffffff; stroke: #1d4ed8; stroke-width: 1.8; }
+      .uc-iter2 { fill: #fffbeb; stroke: #d97706; stroke-width: 1.8; stroke-dasharray: 6 3; }
+      .uc-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12.5px; font-weight: 600; fill: #0f172a; text-anchor: middle; }
+      .actor-stroke { stroke: #0f172a; stroke-width: 2; fill: none; }
+      .actor-head { fill: #e0f2fe; stroke: #0f172a; stroke-width: 2; }
+      .actor-lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .assoc { stroke: #334155; stroke-width: 1.6; fill: none; }
+      .dep { stroke: #475569; stroke-width: 1.5; stroke-dasharray: 6 4; fill: none; }
+      .stereo { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-style: italic; fill: #475569; text-anchor: middle; }
+      .legend-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+    </style>
+    <marker id="open-arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#475569" stroke-width="1.6"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="740" class="bg"/>
+
+  <!-- Граница системы -->
+  <rect x="200" y="25" width="720" height="655" rx="6" class="sys-box"/>
+  <text x="560" y="54" class="sys-title">Эмулятор базы Disney Infinity для Xbox 360 (Toyless)</text>
+
+  <!-- АКТЁР 1 (слева сверху): Игрок (Пользователь) -->
+  <g transform="translate(88, 220)">
+    <circle cx="0" cy="-35" r="14" class="actor-head"/>
+    <line x1="0" y1="-21" x2="0" y2="18" class="actor-stroke"/>
+    <line x1="-22" y1="-8" x2="22" y2="-8" class="actor-stroke"/>
+    <line x1="0" y1="18" x2="-18" y2="48" class="actor-stroke"/>
+    <line x1="0" y1="18" x2="18" y2="48" class="actor-stroke"/>
+    <text x="0" y="70" class="actor-lbl">Игрок</text>
+    <text x="0" y="86" class="legend-txt" text-anchor="middle">(Веб-браузер)</text>
+  </g>
+
+  <!-- АКТЁР 2 (слева снизу): Разработчик / Тестировщик -->
+  <g transform="translate(88, 555)">
+    <circle cx="0" cy="-35" r="14" class="actor-head"/>
+    <line x1="0" y1="-21" x2="0" y2="18" class="actor-stroke"/>
+    <line x1="-22" y1="-8" x2="22" y2="-8" class="actor-stroke"/>
+    <line x1="0" y1="18" x2="-18" y2="48" class="actor-stroke"/>
+    <line x1="0" y1="18" x2="18" y2="48" class="actor-stroke"/>
+    <text x="0" y="70" class="actor-lbl">Разработчик /</text>
+    <text x="0" y="86" class="actor-lbl">Тестировщик</text>
+  </g>
+
+  <!-- АКТЁР 3 (справа): Консоль Xbox 360 -->
+  <g transform="translate(1030, 350)">
+    <circle cx="0" cy="-35" r="14" class="actor-head"/>
+    <line x1="0" y1="-21" x2="0" y2="18" class="actor-stroke"/>
+    <line x1="-22" y1="-8" x2="22" y2="-8" class="actor-stroke"/>
+    <line x1="0" y1="18" x2="-18" y2="48" class="actor-stroke"/>
+    <line x1="0" y1="18" x2="18" y2="48" class="actor-stroke"/>
+    <text x="0" y="70" class="actor-lbl">Консоль</text>
+    <text x="0" y="86" class="actor-lbl">Xbox 360</text>
+  </g>
+
+  <!-- ВАРИАНТЫ ИСПОЛЬЗОВАНИЯ (овалы) -->
+  <!-- Левая колонка (Web UI) -->
+  <ellipse cx="385" cy="115" rx="140" ry="30" class="uc"/>
+  <text x="385" y="112" class="uc-txt">Открыть панель управления</text>
+  <text x="385" y="128" class="uc-txt">(Captive Portal / Web UI)</text>
+
+  <ellipse cx="385" cy="210" rx="140" ry="30" class="uc"/>
+  <text x="385" y="207" class="uc-txt">Разместить фигурку,</text>
+  <text x="385" y="223" class="uc-txt">плейсет или диск в слот</text>
+
+  <ellipse cx="385" cy="305" rx="140" ry="30" class="uc"/>
+  <text x="385" y="309" class="uc-txt">Снять фигурку со слота</text>
+
+  <ellipse cx="385" cy="400" rx="140" ry="30" class="uc"/>
+  <text x="385" y="397" class="uc-txt">Настроить подключение</text>
+  <text x="385" y="413" class="uc-txt">к домашнему Wi-Fi (STA)</text>
+
+  <ellipse cx="385" cy="495" rx="140" ry="30" class="uc-iter2"/>
+  <text x="385" y="492" class="uc-txt">Импортировать / экспортировать</text>
+  <text x="385" y="508" class="uc-txt">дамп .bin (320 Б)</text>
+
+  <ellipse cx="385" cy="595" rx="140" ry="30" class="uc"/>
+  <text x="385" y="592" class="uc-txt">Наблюдать диагностические</text>
+  <text x="385" y="608" class="uc-txt">логи по UART (115200)</text>
+
+  <!-- Правая колонка (внутренние + Xbox 360) -->
+  <ellipse cx="755" cy="130" rx="132" ry="30" class="uc"/>
+  <text x="755" y="127" class="uc-txt">Найти объект в каталоге</text>
+  <text x="755" y="143" class="uc-txt">(322 позиции, фильтры)</text>
+
+  <ellipse cx="755" cy="225" rx="132" ry="30" class="uc"/>
+  <text x="755" y="222" class="uc-txt">Синтезировать и сохранить</text>
+  <text x="755" y="238" class="uc-txt">320-байтный дамп (LittleFS)</text>
+
+  <ellipse cx="755" cy="335" rx="132" ry="30" class="uc"/>
+  <text x="755" y="332" class="uc-txt">Пройти аутентификацию</text>
+  <text x="755" y="348" class="uc-txt">XSM3 по USB</text>
+
+  <ellipse cx="755" cy="435" rx="132" ry="30" class="uc"/>
+  <text x="755" y="432" class="uc-txt">Обменяться командами</text>
+  <text x="755" y="448" class="uc-txt">портала (0x80–0xB5, 0xAB)</text>
+
+  <ellipse cx="755" cy="535" rx="132" ry="30" class="uc"/>
+  <text x="755" y="532" class="uc-txt">Сохранить прогресс игры</text>
+  <text x="755" y="548" class="uc-txt">(0xA3 → debounce 1500 мс)</text>
+
+  <ellipse cx="755" cy="625" rx="132" ry="28" class="uc"/>
+  <text x="755" y="629" class="uc-txt">Восстановить слоты при старте</text>
+
+  <!-- АССОЦИАЦИИ: Игрок -> ВИ -->
+  <line x1="115" y1="210" x2="245" y2="115" class="assoc"/>
+  <line x1="115" y1="220" x2="245" y2="210" class="assoc"/>
+  <line x1="115" y1="230" x2="245" y2="305" class="assoc"/>
+  <line x1="115" y1="240" x2="245" y2="400" class="assoc"/>
+  <line x1="115" y1="250" x2="245" y2="495" class="assoc"/>
+
+  <!-- АССОЦИАЦИИ: Разработчик -> ВИ -->
+  <line x1="115" y1="560" x2="245" y2="595" class="assoc"/>
+
+  <!-- АССОЦИАЦИИ: Xbox 360 -> ВИ -->
+  <line x1="1002" y1="345" x2="887" y2="335" class="assoc"/>
+  <line x1="1002" y1="358" x2="887" y2="435" class="assoc"/>
+  <line x1="1002" y1="370" x2="887" y2="535" class="assoc"/>
+
+  <!-- ОТНОШЕНИЯ include и extend -->
+  <!-- Разместить фигурку include Найти объект в каталоге -->
+  <line x1="518" y1="196" x2="635" y2="144" class="dep" marker-end="url(#open-arr)"/>
+  <text x="568" y="158" class="stereo">«include»</text>
+
+  <!-- Разместить фигурку include Синтезировать и сохранить дамп -->
+  <line x1="525" y1="215" x2="623" y2="223" class="dep" marker-end="url(#open-arr)"/>
+  <text x="574" y="210" class="stereo">«include»</text>
+
+  <!-- Импортировать .bin extend Разместить фигурку -->
+  <polyline points="280,473 220,473 220,232 252,232" class="dep" marker-end="url(#open-arr)"/>
+  <text x="258" y="360" class="stereo">«extend»</text>
+
+  <!-- Сохранить прогресс extend Обменяться командами -->
+  <line x1="755" y1="505" x2="755" y2="465" class="dep" marker-end="url(#open-arr)"/>
+  <text x="795" y="489" class="stereo">«extend»</text>
+
+  <!-- Восстановить слоты include Синтезировать и сохранить дамп -->
+  <line x1="650" y1="608" x2="628" y2="245" class="dep" marker-end="url(#open-arr)"/>
+  <text x="600" y="468" class="stereo">«include»</text>
+
+  <!-- Легенда -->
+  <rect x="200" y="694" width="18" height="12" rx="6" class="uc"/>
+  <text x="226" y="704" class="legend-txt">— Функциональность MVP (Итерация 1)</text>
+  <rect x="520" y="694" width="18" height="12" rx="6" class="uc-iter2"/>
+  <text x="546" y="704" class="legend-txt">— Расширение Итерации 2 (прототипировано в Web UI)</text>
+</svg>
