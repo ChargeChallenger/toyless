@@ -1,0 +1,4 @@
+*.pdf
+web/
+.DS_Store
+Thumbs.db
