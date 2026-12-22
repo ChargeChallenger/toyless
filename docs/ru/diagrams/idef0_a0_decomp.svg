@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 800" width="1160" height="800">
+  <defs>
+    <style>
+      .frame { fill: #ffffff; stroke: #1f2937; stroke-width: 1.5; }
+      .header-text { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; fill: #1f2937; }
+      .header-bold { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #111827; }
+      .box { fill: #f8fafc; stroke: #1e293b; stroke-width: 2; }
+      .box-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .box-code { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #334155; text-anchor: end; }
+      .arrow-in { stroke: #15803d; stroke-width: 1.7; fill: none; }
+      .arrow-ctrl { stroke: #1d4ed8; stroke-width: 1.7; fill: none; }
+      .arrow-out { stroke: #b91c1c; stroke-width: 1.7; fill: none; }
+      .arrow-mech { stroke: #475569; stroke-width: 1.7; fill: none; }
+      .arrow-int { stroke: #0f172a; stroke-width: 1.7; fill: none; }
+      .lbl-in { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #166534; }
+      .lbl-ctrl { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #1e40af; }
+      .lbl-out { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #991b1b; }
+      .lbl-mech { font-family: "Segoe UI", Arial, sans-serif; font-size: 11.5px; font-weight: 600; fill: #334155; }
+      .lbl-int { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #0f172a; }
+    </style>
+    <marker id="arr-in" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-ctrl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-out" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+    </marker>
+    <marker id="arr-mech" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-int" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <!-- Внешняя рамка -->
+  <rect x="10" y="10" width="1140" height="780" class="frame"/>
+
+  <!-- Верхний штамп -->
+  <line x1="10" y1="74" x2="1150" y2="74" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="200" y1="10" x2="200" y2="74" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="880" y1="10" x2="880" y2="74" stroke="#1f2937" stroke-width="1.2"/>
+
+  <text x="105" y="47" class="header-bold" text-anchor="middle">СибГИУ (ПИТиП)</text>
+  <text x="218" y="34" class="header-text">ПРОЕКТ: Эмулятор базы Disney Infinity (Toyless) | АВТОР: Горбатых Н.А.</text>
+  <text x="218" y="56" class="header-text">ДИАГРАММА ДЕКОМПОЗИЦИИ ПЕРВОГО УРОВНЯ (IDEF0)</text>
+  <text x="1015" y="47" class="header-bold" text-anchor="middle">КОНТЕКСТ: A-0</text>
+
+  <!-- Нижний штамп -->
+  <line x1="10" y1="740" x2="1150" y2="740" stroke="#1f2937" stroke-width="1.5"/>
+  <line x1="220" y1="740" x2="220" y2="790" stroke="#1f2937" stroke-width="1.2"/>
+  <line x1="940" y1="740" x2="940" y2="790" stroke="#1f2937" stroke-width="1.2"/>
+
+  <text x="24" y="770" class="header-bold">Ветка: A0</text>
+  <text x="580" y="770" class="header-bold" text-anchor="middle">Название: Эмуляция работы портала Disney Infinity для Xbox 360</text>
+  <text x="958" y="770" class="header-bold">Номер: 2</text>
+
+  <!-- 4 функциональных блока по диагонали (A1..A4) -->
+  <!-- A1 -->
+  <rect x="175" y="175" width="195" height="90" class="box"/>
+  <text x="272" y="208" class="box-title">USB-транспорт и</text>
+  <text x="272" y="226" class="box-title">аутентификация</text>
+  <text x="272" y="244" class="box-title">XSM3</text>
+  <text x="360" y="257" class="box-code">A1</text>
+
+  <!-- A2 -->
+  <rect x="425" y="305" width="195" height="90" class="box"/>
+  <text x="522" y="338" class="box-title">Wi-Fi, Captive Portal</text>
+  <text x="522" y="356" class="box-title">и HTTP-сервер</text>
+  <text x="522" y="374" class="box-title">(Web UI)</text>
+  <text x="610" y="387" class="box-code">A2</text>
+
+  <!-- A3 -->
+  <rect x="655" y="435" width="195" height="90" class="box"/>
+  <text x="752" y="468" class="box-title">Синтез дампов и</text>
+  <text x="752" y="486" class="box-title">управление Flash</text>
+  <text x="752" y="504" class="box-title">(LittleFS)</text>
+  <text x="840" y="517" class="box-code">A3</text>
+
+  <!-- A4 -->
+  <rect x="875" y="560" width="195" height="90" class="box"/>
+  <text x="972" y="593" class="box-title">Эмуляция протокола</text>
+  <text x="972" y="611" class="box-title">Disney Infinity</text>
+  <text x="972" y="629" class="box-title">(9 слотов)</text>
+  <text x="1060" y="642" class="box-code">A4</text>
+
+  <!-- УПРАВЛЕНИЕ (сверху) -->
+  <!-- C1: Протокол XSM3 и XInput -> A1 -->
+  <line x1="272" y1="86" x2="272" y2="175" class="arrow-ctrl" marker-end="url(#arr-ctrl)"/>
+  <text x="278" y="106" class="lbl-ctrl">Протокол XSM3</text>
+  <text x="278" y="121" class="lbl-ctrl">и XInput</text>
+
+  <!-- C2: Формат MIFARE и каталог 322 фигур -> A2 и A3 -->
+  <polyline points="752,86 752,435" class="arrow-ctrl" marker-end="url(#arr-ctrl)"/>
+  <polyline points="752,135 555,135 555,305" class="arrow-ctrl" marker-end="url(#arr-ctrl)"/>
+  <text x="562" y="128" class="lbl-ctrl">Каталог 322 фигур и формат MIFARE (320 Б)</text>
+
+  <!-- C3: Протокол команд Disney Infinity -> A4 -->
+  <line x1="972" y1="86" x2="972" y2="560" class="arrow-ctrl" marker-end="url(#arr-ctrl)"/>
+  <text x="978" y="106" class="lbl-ctrl">Протокол команд</text>
+  <text x="978" y="121" class="lbl-ctrl">Disney Infinity</text>
+
+  <!-- ВХОДЫ (слева) -->
+  <!-- I1: USB-запросы XSM3 и команды игры -> A1 -->
+  <line x1="22" y1="220" x2="175" y2="220" class="arrow-in" marker-end="url(#arr-in)"/>
+  <text x="26" y="200" class="lbl-in">USB-запросы XSM3</text>
+  <text x="26" y="214" class="lbl-in">и команды игры</text>
+
+  <!-- I2: Команды игрока по HTTP -> A2 -->
+  <line x1="22" y1="350" x2="425" y2="350" class="arrow-in" marker-end="url(#arr-in)"/>
+  <text x="26" y="342" class="lbl-in">HTTP-команды игрока (выбор/снятие слота, Wi-Fi)</text>
+
+  <!-- I3: Сохранённые дампы и конфиг -> A3 -->
+  <line x1="22" y1="480" x2="655" y2="480" class="arrow-in" marker-end="url(#arr-in)"/>
+  <text x="26" y="472" class="lbl-in">Сохранённые дампы (.bin) и active_slots.bin из Flash</text>
+
+  <!-- МЕЖБЛОЧНЫЕ СВЯЗИ -->
+  <!-- A1 -> A2 (управление: событие XSM3 Auth Success запускает Wi-Fi) -->
+  <polyline points="370,220 495,220 495,305" class="arrow-int" marker-end="url(#arr-int)"/>
+  <text x="378" y="212" class="lbl-int">Событие XSM3 OK (ICC)</text>
+
+  <!-- A1 -> A4 (вход: пакеты команд 0xFF 0x80..0xB5) -->
+  <polyline points="370,245 400,245 400,605 875,605" class="arrow-int" marker-end="url(#arr-int)"/>
+  <text x="410" y="597" class="lbl-int">Кадры команд игры (0x80–0xB5)</text>
+
+  <!-- A2 -> A3 (вход: запрос синтеза/загрузки/очистки слота) -->
+  <polyline points="620,365 695,365 695,435" class="arrow-int" marker-end="url(#arr-int)"/>
+  <text x="626" y="357" class="lbl-int">Запрос слота</text>
+
+  <!-- A3 -> A4 (вход: команда ICC с 320-байтным дампом) -->
+  <polyline points="850,495 925,495 925,560" class="arrow-int" marker-end="url(#arr-int)"/>
+  <text x="856" y="487" class="lbl-int">Дамп 320 Б (ICC)</text>
+
+  <!-- Обратная связь A4 -> A3 (событие записи 0xA3 / dirty) -->
+  <polyline points="875,630 635,630 635,505 655,505" class="arrow-int" marker-end="url(#arr-int)"/>
+  <text x="645" y="646" class="lbl-int">Событие записи 0xA3 (dirty → debounce 1500 мс)</text>
+
+  <!-- ВЫХОДЫ (справа) -->
+  <!-- O1: Ответы XSM3 и USB-пакеты (из A1 и A4) -->
+  <line x1="370" y1="195" x2="1136" y2="195" class="arrow-out" marker-end="url(#arr-out)"/>
+  <polyline points="1070,590 1105,590 1105,195" class="arrow-out"/>
+  <text x="772" y="187" class="lbl-out">Ответы XSM3, данные фигурок (0xAA) и события 0xAB (USB)</text>
+
+  <!-- O2: Web UI и JSON статус (из A2) -->
+  <line x1="620" y1="330" x2="1136" y2="330" class="arrow-out" marker-end="url(#arr-out)"/>
+  <text x="772" y="322" class="lbl-out">Веб-интерфейс (Web UI) и статус портала (JSON)</text>
+
+  <!-- O3: Обновлённые дампы и лог UART (из A3 и A4) -->
+  <line x1="850" y1="465" x2="1136" y2="465" class="arrow-out" marker-end="url(#arr-out)"/>
+  <polyline points="1070,625 1118,625 1118,465" class="arrow-out"/>
+  <text x="862" y="457" class="lbl-out">Дампы .bin, active_slots.bin, лог UART</text>
+
+  <!-- МЕХАНИЗМЫ (снизу) -->
+  <!-- M1: Core 0 (RP2040) -> A1 и A4 -->
+  <polyline points="272,725 272,265" class="arrow-mech" marker-end="url(#arr-mech)"/>
+  <polyline points="272,700 972,700 972,650" class="arrow-mech" marker-end="url(#arr-mech)"/>
+  <text x="280" y="720" class="lbl-mech">RP2040 Core 0 (TinyUSB, libxsm3, Движок)</text>
+
+  <!-- M2: Core 1 (RP2040 + CYW43439) -> A2 и A3 -->
+  <polyline points="522,725 522,395" class="arrow-mech" marker-end="url(#arr-mech)"/>
+  <polyline points="522,676 752,676 752,525" class="arrow-mech" marker-end="url(#arr-mech)"/>
+  <text x="530" y="720" class="lbl-mech">RP2040 Core 1 + CYW43439 (lwIP, LittleFS, tiny-aes)</text>
+</svg>

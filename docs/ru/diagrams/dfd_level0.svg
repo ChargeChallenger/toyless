@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .entity { fill: #e0f2fe; stroke: #0369a1; stroke-width: 2; }
+      .entity-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0c4a6e; text-anchor: middle; }
+      .proc { fill: #f8fafc; stroke: #1e293b; stroke-width: 2; }
+      .proc-hdr { fill: #e2e8f0; stroke: #1e293b; stroke-width: 1.5; }
+      .proc-num { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .proc-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #0f172a; text-anchor: middle; }
+      .store-bg { fill: #fefce8; stroke: none; }
+      .store-line { stroke: #a16207; stroke-width: 2; fill: none; }
+      .store-id { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #854d0e; text-anchor: middle; }
+      .store-txt { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #713f12; }
+      .flow { stroke: #334155; stroke-width: 1.7; fill: none; }
+      .flow-lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #1e293b; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1160" height="680" class="bg"/>
+  <text x="580" y="34" class="title">Диаграмма потоков данных (DFD, нотация Гейна–Сарсона) — Эмулятор Toyless</text>
+
+  <!-- ВНЕШНИЕ СУЩНОСТИ -->
+  <!-- E1: Игрок (Браузер) -->
+  <rect x="28" y="120" width="145" height="68" class="entity"/>
+  <text x="100" y="150" class="entity-txt">Игрок</text>
+  <text x="100" y="169" class="entity-txt">(Веб-браузер)</text>
+
+  <!-- E2: Консоль Xbox 360 -->
+  <rect x="985" y="280" width="148" height="72" class="entity"/>
+  <text x="1059" y="311" class="entity-txt">Консоль</text>
+  <text x="1059" y="330" class="entity-txt">Xbox 360</text>
+
+  <!-- E3: Разработчик (UART) -->
+  <rect x="985" y="555" width="148" height="60" class="entity"/>
+  <text x="1059" y="582" class="entity-txt">Терминал UART</text>
+  <text x="1059" y="600" class="entity-txt">(115200 8N1)</text>
+
+  <!-- ПРОЦЕССЫ (Нотация Гейна-Сарсона: прямоугольник с шапкой номера) -->
+  <!-- P1: HTTP-сервер и Captive Portal -->
+  <rect x="295" y="105" width="185" height="96" rx="10" class="proc"/>
+  <line x1="295" y1="131" x2="480" y2="131" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="387" y="123" class="proc-num">1.0</text>
+  <text x="387" y="156" class="proc-txt">Обработка HTTP API</text>
+  <text x="387" y="173" class="proc-txt">и выдача Web UI</text>
+  <text x="387" y="190" class="proc-txt">(Core 1)</text>
+
+  <!-- P2: Синтезатор и менеджер хранилища -->
+  <rect x="295" y="325" width="185" height="96" rx="10" class="proc"/>
+  <line x1="295" y1="351" x2="480" y2="351" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="387" y="343" class="proc-num">2.0</text>
+  <text x="387" y="376" class="proc-txt">Синтез дампов</text>
+  <text x="387" y="393" class="proc-txt">и управление Flash</text>
+  <text x="387" y="410" class="proc-txt">(Core 1)</text>
+
+  <!-- P3: Движок протокола Disney Infinity -->
+  <rect x="650" y="325" width="195" height="96" rx="10" class="proc"/>
+  <line x1="650" y1="351" x2="845" y2="351" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="747" y="343" class="proc-num">3.0</text>
+  <text x="747" y="376" class="proc-txt">Движок протокола</text>
+  <text x="747" y="393" class="proc-txt">Disney Infinity</text>
+  <text x="747" y="410" class="proc-txt">(Core 0)</text>
+
+  <!-- P4: Аутентификация XSM3 и USB-транспорт -->
+  <rect x="650" y="135" width="195" height="96" rx="10" class="proc"/>
+  <line x1="650" y1="161" x2="845" y2="161" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="747" y="153" class="proc-num">4.0</text>
+  <text x="747" y="186" class="proc-txt">USB-транспорт и</text>
+  <text x="747" y="203" class="proc-txt">криптография XSM3</text>
+  <text x="747" y="220" class="proc-txt">(Core 0)</text>
+
+  <!-- ХРАНИЛИЩА (Гейн-Сарсон: открытый справа прямоугольник с ячейкой номера слева) -->
+  <!-- D1: XIP Каталог 322 фигур -->
+  <g transform="translate(28, 345)">
+    <rect x="0" y="0" width="190" height="44" class="store-bg"/>
+    <polyline points="190,0 0,0 0,44 190,44" class="store-line"/>
+    <line x1="36" y1="0" x2="36" y2="44" class="store-line"/>
+    <text x="18" y="27" class="store-id">D1</text>
+    <text x="46" y="19" class="store-txt">Каталог фигур</text>
+    <text x="46" y="35" class="store-txt">(XIP Flash, 322 шт.)</text>
+  </g>
+
+  <!-- D2: LittleFS /figures/*.bin -->
+  <g transform="translate(150, 560)">
+    <rect x="0" y="0" width="215" height="46" class="store-bg"/>
+    <polyline points="215,0 0,0 0,46 215,46" class="store-line"/>
+    <line x1="36" y1="0" x2="36" y2="46" class="store-line"/>
+    <text x="18" y="28" class="store-id">D2</text>
+    <text x="46" y="20" class="store-txt">LittleFS: /figures/</text>
+    <text x="46" y="36" class="store-txt">&lt;HEX_ID&gt;.bin (320 Б)</text>
+  </g>
+
+  <!-- D3: LittleFS /saves/ -->
+  <g transform="translate(410, 560)">
+    <rect x="0" y="0" width="215" height="46" class="store-bg"/>
+    <polyline points="215,0 0,0 0,46 215,46" class="store-line"/>
+    <line x1="36" y1="0" x2="36" y2="46" class="store-line"/>
+    <text x="18" y="28" class="store-id">D3</text>
+    <text x="46" y="20" class="store-txt">LittleFS: /saves/</text>
+    <text x="46" y="36" class="store-txt">active_slots.bin, wifi.cfg</text>
+  </g>
+
+  <!-- D4: SRAM 9 слотов портала -->
+  <g transform="translate(650, 560)">
+    <rect x="0" y="0" width="215" height="46" class="store-bg"/>
+    <polyline points="215,0 0,0 0,46 215,46" class="store-line"/>
+    <line x1="36" y1="0" x2="36" y2="46" class="store-line"/>
+    <text x="18" y="28" class="store-id">D4</text>
+    <text x="46" y="20" class="store-txt">ОЗУ слотов (SRAM)</text>
+    <text x="46" y="36" class="store-txt">9 слотов × 320 Б + FIFO</text>
+  </g>
+
+  <!-- ПОТОКИ ДАННЫХ -->
+  <!-- E1 <-> P1 -->
+  <line x1="173" y1="138" x2="295" y2="138" class="flow" marker-end="url(#arr)"/>
+  <text x="182" y="130" class="flow-lbl">HTTP POST /api/slot</text>
+
+  <line x1="295" y1="172" x2="173" y2="172" class="flow" marker-end="url(#arr)"/>
+  <text x="182" y="190" class="flow-lbl">Web UI + JSON статус</text>
+
+  <!-- D1 -> P1 (каталог для /api/catalog) -->
+  <polyline points="122,345 122,250 325,250 325,201" class="flow" marker-end="url(#arr)"/>
+  <text x="132" y="242" class="flow-lbl">Каталог GZIP (322 шт.)</text>
+
+  <!-- D1 -> P2 (метаданные toy_id) -->
+  <line x1="218" y1="367" x2="295" y2="367" class="flow" marker-end="url(#arr)"/>
+  <text x="224" y="359" class="flow-lbl">toy_id</text>
+
+  <!-- P1 <-> P2 -->
+  <line x1="365" y1="201" x2="365" y2="325" class="flow" marker-end="url(#arr)"/>
+  <text x="248" y="282" class="flow-lbl">Выбор / снятие слота</text>
+
+  <line x1="415" y1="325" x2="415" y2="201" class="flow" marker-end="url(#arr)"/>
+  <text x="422" y="282" class="flow-lbl">Статус слотов</text>
+
+  <!-- P2 <-> D2 -->
+  <line x1="330" y1="421" x2="330" y2="560" class="flow" marker-end="url(#arr)"/>
+  <line x1="305" y1="560" x2="305" y2="421" class="flow" marker-end="url(#arr)"/>
+  <text x="172" y="510" class="flow-lbl">Чтение / запись .bin</text>
+
+  <!-- P2 <-> D3 -->
+  <polyline points="435,421 435,560" class="flow" marker-end="url(#arr)"/>
+  <polyline points="465,560 465,421" class="flow" marker-end="url(#arr)"/>
+  <text x="472" y="510" class="flow-lbl">active_slots / wifi.cfg</text>
+
+  <!-- P2 -> P3 (ICC Cmd) -->
+  <line x1="480" y1="358" x2="650" y2="358" class="flow" marker-end="url(#arr)"/>
+  <text x="492" y="349" class="flow-lbl">ICC: SET/REMOVE (320 Б)</text>
+
+  <!-- P3 -> P2 (ICC Evt: dirty) -->
+  <line x1="650" y1="395" x2="480" y2="395" class="flow" marker-end="url(#arr)"/>
+  <text x="492" y="413" class="flow-lbl">ICC: FIGURE_DIRTY (0xA3)</text>
+
+  <!-- P4 -> P1 (Auth Success -> запуск Wi-Fi) -->
+  <line x1="650" y1="168" x2="480" y2="168" class="flow" marker-end="url(#arr)"/>
+  <text x="496" y="160" class="flow-lbl">ICC: AUTH_SUCCESS</text>
+
+  <!-- P4 <-> P3 -->
+  <line x1="720" y1="231" x2="720" y2="325" class="flow" marker-end="url(#arr)"/>
+  <text x="580" y="280" class="flow-lbl">Команды 0x80–0xB5</text>
+
+  <line x1="775" y1="325" x2="775" y2="231" class="flow" marker-end="url(#arr)"/>
+  <text x="783" y="280" class="flow-lbl">Ответы 0xAA / 0xAB</text>
+
+  <!-- P3 <-> D4 -->
+  <line x1="725" y1="421" x2="725" y2="560" class="flow" marker-end="url(#arr)"/>
+  <line x1="765" y1="560" x2="765" y2="421" class="flow" marker-end="url(#arr)"/>
+  <text x="774" y="498" class="flow-lbl">Блоки 16 Б / очередь 0xAB</text>
+
+  <!-- P4 <-> E2 (Xbox 360) -->
+  <polyline points="845,180 1045,180 1045,280" class="flow" marker-end="url(#arr)"/>
+  <text x="862" y="172" class="flow-lbl">USB IN: XSM3, 0xAA, 0xAB</text>
+
+  <polyline points="985,305 900,305 900,210 845,210" class="flow" marker-end="url(#arr)"/>
+  <text x="908" y="255" class="flow-lbl">USB OUT / EP0</text>
+  <text x="908" y="270" class="flow-lbl">(XSM3, 0xFF)</text>
+
+  <!-- Лог UART (P3/P4 -> E3) -->
+  <polyline points="845,400 940,400 940,585 985,585" class="flow" marker-end="url(#arr)"/>
+  <text x="948" y="510" class="flow-lbl">Логи UART</text>
+  <text x="948" y="525" class="flow-lbl">(кольцо 4 КБ)</text>
+</svg>
